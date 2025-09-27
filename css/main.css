@@ -1,0 +1,765 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: "Montserrat", sans-serif;
+    
+}
+.mb-100{
+    margin-bottom: 100px;
+}
+.py-70{
+    padding-block: 70px;
+}
+.w-15{
+    width: 15%;
+}
+:root{
+    --titleColor : rgb(52, 52, 52) ;
+    --essayColor : rgb(116, 129, 130);
+    --bgNotWhite: rgb(247, 247, 247) ;
+    --bs-tertiary-bg-rgb: transparent;
+    --bs-emphasis-color-rgb: white;
+    --bs-navbar-toggler-focus-width: 0px;
+    --bs-border-width:0px;
+    --bs-border-radius: 2px;
+}
+
+.hero{
+    height: 100vh;
+    background-image:linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(../images/bg.jpg);
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+.hero .navbar a.navbar-brand{
+    font-size: 18px;
+    font-weight: 800;
+    font-family: "Montserrat", sans-serif;
+    letter-spacing:1px
+}
+.hero .navbar .collapse ul li{
+    width: fit-content;
+}
+.hero .navbar .collapse ul li a{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    padding-inline: 0;
+    margin-inline: 8px;
+}
+.hero .navbar .collapse ul li a.active{
+    position: relative;
+}
+.hero .navbar .collapse ul li a.active::after{
+    content: "";
+    width: 0%;
+    height: 3px;
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    bottom: 15%;
+    left: 0;
+    animation-name: myAnimation;
+    animation-duration: .5s;
+    width: 100%;
+}
+@keyframes myAnimation {
+  from {width: 0%}
+  to {width: 100%;}
+}
+.navbar-nav{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    padding-block: 20px;
+    background-color: white;
+    color: black;
+}
+.navbar-toggler-icon{
+    color: white;
+}
+.animeation{
+    font-weight:500 ;
+}
+.hero .title h2{
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.hero .title h3{
+    font-size: 30px;
+    font-weight: 200;
+}
+.links{
+    margin-top:30px;
+}
+.HeaderIcon{
+    background-color: rgba(0, 0, 0, .3);
+    padding: 5px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
+.fixed-nav{
+    background-color: white !important;
+    color: black !important;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 55px;
+}
+.fixed-nav .navbar-brand,
+.fixed-nav .nav-link {
+  color: black !important;
+}
+.fixed-nav .navbar-collapse{
+    color: black;
+    background-color: white;
+    height: 55px;
+}
+.fixed-nav .fa-bars{
+    color: black !important;
+}
+.fixed-nav .nav-link.active {
+  color: rgb(0, 0, 0) !important;
+}
+.fixed-nav .nav-link.active::after {
+  background-color: rgb(0, 0, 0) !important;
+}
+#navbar {
+  transition: all 0.3s ease-in-out; 
+}
+.about .person .dots{
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    background-image: radial-gradient(rgb(229, 229, 229) 1px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    transform: translate(-5%, 5%);
+    z-index: -1;
+}
+.about .details h2{
+    color: var(--titleColor);
+    font-size: 30px;
+    font-weight: 800;
+}
+.about .details span small{
+    color: rgb(153, 153, 153);
+    font-size: 14px;
+    font-weight: 400;
+    word-spacing: 4.5px;
+    letter-spacing: 1.5px;
+}
+.about .details p{
+    color: rgb(153, 153, 153);
+    font-size: 15px;
+    font-weight: 400;
+    margin-block: 20px;
+    line-height: 1.8;
+    max-width: 700px;
+}
+.about .details p span{
+    color: rgb(119, 119, 119);
+    font-size: 15px;
+    font-weight: 600;
+}
+.about .details .web{
+    width: 100%;
+    height: 25px;
+    border-radius: 4px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+    position: relative;
+    margin-block: 25px;
+}
+.about .details .web::before{
+    content: "";
+    width: 0%;
+    height: 25px;
+    border-radius: 4px;
+    position: absolute;
+    background-color: black;
+    animation-name: myAnimation2;
+    animation-duration: 1.5s;
+    width: 95%;
+}
+@keyframes myAnimation2 {
+  from {width: 0%}
+  to {width: 95%;}
+}
+.about .details .web::after{
+    content: "web porgramming  95%";
+    color: #fff;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 500;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.about .details .brand{
+    width: 100%;
+    height: 25px;
+    border-radius: 4px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+    position: relative;
+    margin-block: 25px;
+}
+.about .details .brand::before{
+    content: "";
+    width: 0%;
+    height: 25px;
+    border-radius: 4px;
+    position: absolute;
+    background-color: black;
+    animation-name: myAnimation3;
+    animation-duration: 1.5s;
+    width: 80%;
+}
+@keyframes myAnimation3 {
+  from {width: 0%}
+  to {width: 80%;}
+}
+.about .details .brand::after{
+    content: "branding  80%";
+    color: #fff;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 500;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+
+.about .details .develop{
+    width: 100%;
+    height: 25px;
+    border-radius: 4px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+    position: relative;
+    margin-block: 25px;
+    margin-bottom: 30px;
+}
+.about .details .develop::before{
+    content: "";
+    width: 0%;
+    height: 25px;
+    border-radius: 4px;
+    position: absolute;
+    background-color: black;
+    animation-name: myAnimation4;
+    animation-duration: 1.5s;
+    width: 90%;
+}
+@keyframes myAnimation4 {
+  from {width: 0%}
+  to {width: 90%;}
+}
+.about .details .develop::after{
+    content: "developing 90%";
+    color: #fff;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 500;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.about .details .download{
+    transition: all .5s;
+    font-size: 13px  ;
+    font-weight: 400 ; 
+    padding-inline: 25px;
+    padding-block: 10px;
+    border: .4px black solid;
+    border-radius: 4px;
+}
+.about .details .download:hover{
+    background-color: white;
+    color: black;
+}
+.about .details .contact{
+    background-color: white !important;
+    color: black;
+    transition: all .5s;
+    font-size: 13px  ;
+    font-weight: 400 ; 
+    padding-inline: 25px;
+    padding-block: 10px;
+    margin-block: 10px;
+    border: .4px black solid;
+    border-radius: 4px;
+}
+.about .details .contact:hover{
+    background-color: black !important;
+    color: white;
+    
+}
+.services{
+    background-color: var(--bgNotWhite);
+}
+.services .dots{
+    width: 190px;
+    height: 30px;
+    background-color: var(--bgNotWhite);
+    background-image: radial-gradient(rgb(229, 229, 229) 1px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    z-index: -1;
+    top: 40%;
+}
+.services .title h2{
+    z-index: 99999;
+    font-size: 40px;
+    font-weight: 900;
+}
+.services .serviceIcon{
+    width: 75px;
+    height: 75px;
+    background-color: var(--bgNotWhite);
+    border-radius: 50%;
+    transition: all .7s;
+}
+.services .serviceIcon i{
+    transition: all .7s;
+}
+.services .card-body h5{
+    font-size: 18px;
+    font-weight: 800;
+    color: rgb(28, 28, 28);
+}
+.services .card-body p{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--essayColor);
+    line-height: 1.8;
+}
+
+.services .card:hover .serviceIcon{
+    background-color: rgb(28, 28, 28);
+}
+.services .card:hover i{
+    color: var(--bgNotWhite) !important;
+}
+
+
+.team{
+    background-color: var(--bgNotWhite);
+}
+.team .dots{
+    width: 210px;
+    height: 35px;
+    background-color: var(--bgNotWhite);
+    background-image: radial-gradient(rgb(229, 229, 229) 1px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    z-index: -1;
+    top: 25%;
+}
+.team .title h2{
+    z-index: 99999;
+    font-size: 40px;
+    font-weight: 900;
+}
+.team .card-body{
+    background-color: rgb(91, 91, 91);
+}
+.team .card-body .card-title{
+    font-size: 25px;
+    font-weight: 500;
+}
+.team .card-body .card-text{
+    font-size: 20px;
+    font-weight: 700;
+}
+.team .pic img{
+    transition: all .3s;
+}
+.team .pic:hover img{
+    transform: scale(1.2);
+}
+.team .pic .design{
+    background-color: rgba(255, 255, 255, .9);
+    position: absolute;
+    width: 95%;
+    height: 95%;
+    margin: 10px;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    transform: rotateY(180deg) scale(.5);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+.team .pic .design .icon{
+    width: 30px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    border: .7px black solid;
+}
+.team .pic .design .icon:hover{
+    background-color: rgb(255, 255, 255);
+}
+.team .pic .design .icon:hover i{
+    color: rgb(0, 0, 0) !important;
+}
+
+.team .card:hover .design{
+    transform: rotateY(0deg);
+    transform: scale(1);
+    opacity: 1;
+}
+.counter .card-body h5{
+    font-size: 30px;
+    font-weight: 900;
+}
+.counter .card-body p{
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--essayColor);
+}
+.contact .dots{
+    width: 250px;
+    height: 35px;
+    background-color: white;
+    background-image: radial-gradient(rgb(229, 229, 229) 1.5px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    z-index: -1;
+    top: 25%;
+}
+.contact .title h2{
+    z-index: 999;
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--titleColor);
+}
+
+.contact .card-body h5{
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--titleColor);
+}
+.contact .card-body p{
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--essayColor);
+}
+.contact .serviceIcon{
+    width: 60px;
+    height: 60px;
+    background-color: var(--bgNotWhite);
+    border-radius: 50%;
+    transition: all .7s;
+}
+.contact .serviceIcon i{
+    transition: all .7s;
+}
+
+.contact .card:hover .serviceIcon{
+    background-color: rgb(28, 28, 28);
+}
+.contact .card:hover i{
+    color: var(--bgNotWhite) !important;
+}
+.contact .data input{
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px;
+    background-color: rgb(244, 244, 244);
+    border: .5px rgb(244, 244, 244) solid;
+    border-radius: 4px;
+    outline: none;
+}
+.contact .data textarea{
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px;
+    background-color: rgb(244, 244, 244);
+    border: .5px rgb(244, 244, 244) solid;
+    border-radius: 4px;
+    outline: none;
+    height: 120px;
+}
+.contact .data button{
+    font-size: 13px;
+    font-weight: 400;
+    border: .5px black solid;
+    transition: all .4s;
+}
+.contact .data button:hover{
+    background-color: white;
+    color: black;
+}
+.end{
+    background-color: rgb(28, 28, 28);
+    color: var(--essayColor);
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.works .dots{
+    width: 200px;
+    height: 35px;
+    background-color: white;
+    background-image: radial-gradient(rgb(229, 229, 229) 1.5px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    z-index: -1;
+    top: 25%;
+}
+.works .title h2{
+    z-index: 999;
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--titleColor);
+}
+.works .hoverDesign{
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    background-color: white;
+    z-index: 9;
+    margin: 3%;
+    top: 5%;
+    left: 2%;
+    transition: all .5s;
+    opacity: 0;
+    
+}
+/* .works .modal {
+    z-index: 10000 !important;
+    
+}
+.works .carousel-item {
+    z-index: 10000 !important;
+    
+} */
+.works .hoverDesign span{
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--titleColor);
+    font-family: "Montserrat", sans-serif; 
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    transition: all .7s;
+}
+.works .hoverDesign .icon{
+    width: 35px;
+    height: 35px;
+    border: .5px black solid;
+    border-radius: 50%;
+    margin-inline: 5px;
+    margin-top: 25px;
+    transition: all .7s;
+    overflow: hidden;
+}
+.works .hoverDesign .icon:hover{
+    background-color: white !important;
+}
+.works .hoverDesign .icon i{
+    transition: all .3s;
+}
+.works .hoverDesign .icon:hover i{
+    color: rgb(0, 0, 0) !important;
+}
+.works .tab-content .inner:hover .hoverDesign{
+    top: 2%;
+    opacity: 1;
+} 
+    
+    
+.works .tab-content .inner:hover .icon{
+    margin-top: 2.5px;
+}
+.works .tab-content .inner:hover span{
+    margin-bottom: 2.5px;
+}
+.works ul button{
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+    position: relative;
+    padding: 0;
+    margin: 25px;
+}
+.works ul button:hover{
+    color: black;
+}
+.works ul button.active::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(0, 0, 0);
+    width: 0%;
+    height: 3px;
+    bottom: -3px;
+    left: 0;
+    animation-name: myAnimation5;
+    animation-duration: .5s;
+    width: 100%;
+}
+
+@keyframes myAnimation5 {
+  from {width: 0%}
+  to {width: 100%;}
+}
+.clients{
+    background-color: var(--bgNotWhite);
+}
+.clients .dots{
+    width: 280px;
+    height: 30px;
+    background-color: var(--bgNotWhite);
+    background-image: radial-gradient(rgb(229, 229, 229) 1px, transparent 1px);
+    background-size: 10px 10px;
+    position: absolute;
+    z-index: -1;
+    top: 40%;
+}
+.clients .title h2{
+    z-index: 99999;
+    font-size: 40px;
+    font-weight: 900;
+}
+.clients .carousel  .body p{
+    font-size: 15px;
+    font-weight: 400;
+    max-width: 700px;
+    color: var(--essayColor);
+}
+.clients .carousel  .body h2{
+    font-size: 16px;
+    font-weight: 600;
+
+    color: rgb(52, 52, 52);
+}
+.clients .carousel  .body span{
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(136, 136, 136);
+}
+.clients .carousel .active .body p{
+    font-size: 15px;
+    font-weight: 400;
+    max-width: 700px;
+    color: var(--essayColor);
+}
+.clients .carousel .active .body h2{
+    font-size: 16px;
+    font-weight: 600;
+
+    color: rgb(52, 52, 52);
+}
+.clients .carousel .active .body span{
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(136, 136, 136);
+}
+.clients .carousel .active .body .pic{
+    width: 15%;
+}
+.clients .carousel .active .body img{
+    width: 100%;
+}
+.clients .circule{
+    width: 10px;
+    height: 10px;
+    background-color: gray;
+    border-radius: 50%;
+}
+.clients .carousel-indicators{
+    bottom: -15px;
+}
+.carousel-control-prev {
+    left: -15%;
+}
+.carousel-control-next {
+    right: -15%;
+}
+
+
+
+
+
+@media screen and (min-width:768px) {
+    .hero .title h3{
+    font-size: 44px;
+}
+.fixed-nav .navbar-nav{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+}
+@media screen and (min-width:992px) {
+    
+    .navbar-nav{
+    background-color: transparent;
+    color: white;
+}
+.hero .navbar .collapse ul li a.active::after{
+    background-color: rgb(255, 255, 255);
+}
+.fixed-nav{
+    background-color: white !important;
+    color: black !important;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 55px;
+}
+.fixed-nav .navbar-brand,
+.fixed-nav .nav-link {
+  color: black !important;
+}
+
+.fixed-nav .nav-link.active {
+  color: rgb(0, 0, 0) !important;
+}
+.fixed-nav .nav-link.active::after {
+  background-color: rgb(0, 0, 0) !important;
+}
+}
+@media screen and (min-width:1200px) {
+    .hero .title h3{
+    font-size: 60px;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
